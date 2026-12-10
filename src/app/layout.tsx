@@ -7,7 +7,7 @@ import '@/ui-components/styles/ui-components.css';
 import '@/ui-kit/kit.css';
 import '@/components/layout/kaisa-layout.css';
 import GoogleAnalytics from '@/components/layout/google-analytics';
-import GoogleAdsense from '@/components/layout/google-adsense';
+// import GoogleAdsense from '@/components/layout/google-adsense';
 import {UiAlert, UiLoading, UiPopup} from '@/ui-components';
 import ThemeProvider from '@/components/layout/theme-provider';
 import {THEME_STORAGE_KEY} from '@/store/use-theme-store';
@@ -61,7 +61,7 @@ export default function RootLayout({children}: Readonly<{children: React.ReactNo
   return (
     <html lang={DEFAULT_LOCALE} className={`${syne.variable} ${dmSans.variable}`} suppressHydrationWarning>
       <head>
-        <GoogleAdsense />
+        {/* <GoogleAdsense /> */}
       </head>
       <body>
         <script id="kaisa-init-3"

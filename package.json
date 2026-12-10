@@ -11,29 +11,29 @@
     "test": "vitest"
   },
   "devDependencies": {
-    "@types/node": "^20",
+    "@types/node": "^24",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@types/react-google-recaptcha": "^2.1.9",
     "eslint": "^9",
-    "eslint-config-next": "16.2.9",
-    "prettier": "^3.6.2",
-    "typescript": "^5"
+    "eslint-config-next": "16.5.1",
+    "prettier": "^3.10.2",
+    "typescript": "~6.0.3"
   },
   "dependencies": {
     "@bytemd/plugin-gfm": "^1.22.0",
     "@bytemd/plugin-highlight": "^1.22.0",
     "@bytemd/react": "^1.22.0",
-    "ag-grid-community": "^36.0.0",
-    "ag-grid-react": "^36.0.0",
-    "axios": "^1.18.1",
+    "ag-grid-community": "^37.0.0",
+    "ag-grid-react": "^37.0.0",
+    "axios": "^1.22.0",
     "bytemd": "^1.22.0",
     "github-markdown-css": "^5.9.0",
-    "next": "16.2.9",
-    "react": "^19.1.0",
-    "react-dom": "^19.1.0",
+    "next": "16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "react-google-recaptcha": "^3.1.0",
-    "recharts": "^3.10.1",
-    "zustand": "^5.0.6"
+    "recharts": "^3.11.3",
+    "zustand": "^5.1.0"
   }
 }
